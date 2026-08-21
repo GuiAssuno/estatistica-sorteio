@@ -23,7 +23,7 @@ try:
         print(f"Arquivo '{caminho_do_arquivo}' não encontrado. Um novo arquivo será criado.")
         df = pd.DataFrame(columns=novo_resultado.keys())
 
-    # 3. Converta o resultado 
+    # Converta o resultado 
     novo_df = pd.DataFrame([novo_resultado])
 
     # ignore_index=True é importante para resetar o índice da nova linha
