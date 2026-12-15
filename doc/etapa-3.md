@@ -1,0 +1,1 @@
+# Analisar os dados.
